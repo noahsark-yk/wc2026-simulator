@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T23:45:51.598Z",
+  "fetchedAt": "2026-12-03T16:10:17.929Z",
   "source": "eloratings.net",
   "matched": 48,
   "total": 48,
@@ -99,7 +99,7 @@
     },
     "AUS": {
       "name": "Australia",
-      "elo": 1772
+      "elo": 1773
     },
     "CAN": {
       "name": "Canada",
@@ -175,7 +175,7 @@
     },
     "IRQ": {
       "name": "Iraq",
-      "elo": 1538
+      "elo": 1539
     },
     "CPV": {
       "name": "Cape Verde",
