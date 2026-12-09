@@ -539,7 +539,7 @@
       "fifaR": 23,
       "fifaP": 1597.59,
       "adjA": 0.93,
-      "adjD": 1.13,
+      "adjD": 1.12,
       "wpe": 0.9
     },
     {
@@ -609,7 +609,7 @@
       "g": "H",
       "f": "sa",
       "atk": {
-        "s": 0.66,
+        "s": 0.67,
         "w": 1.47
       },
       "def": {
@@ -964,7 +964,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-09T00:33:05.177Z",
+    "generatedAt": "2026-12-09T14:15:42.899Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",
