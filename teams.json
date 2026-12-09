@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "source": "Auto-generated from eloratings.net",
   "teams": [
     {
@@ -310,7 +310,7 @@
       "f": "tr",
       "atk": {
         "s": 1,
-        "w": 2.17
+        "w": 2.16
       },
       "def": {
         "s": 2.16,
@@ -418,7 +418,7 @@
       },
       "fifaR": 9,
       "fifaP": 1774.06,
-      "adjA": 1.42,
+      "adjA": 1.41,
       "adjD": 0.95,
       "wpe": 1.15
     },
@@ -964,11 +964,11 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-08T12:52:17.420Z",
+    "generatedAt": "2026-12-09T00:33:05.177Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",
-    "fifaLastUpdated": "2026-12-08",
+    "fifaLastUpdated": "2026-12-09",
     "fifaTeamCount": 48,
     "methodology": {
       "primaryPeriodStart": "2022-01-01",
