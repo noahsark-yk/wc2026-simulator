@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T14:09:06.576Z",
+  "fetchedAt": "2026-12-10T04:49:01.796Z",
   "source": "eloratings.net",
   "matched": 48,
   "total": 48,
@@ -99,7 +99,7 @@
     },
     "AUS": {
       "name": "Australia",
-      "elo": 1773
+      "elo": 1772
     },
     "CAN": {
       "name": "Canada",
@@ -151,7 +151,7 @@
     },
     "UZB": {
       "name": "Uzbekistan",
-      "elo": 1646
+      "elo": 1645
     },
     "JOR": {
       "name": "Jordan",
@@ -163,7 +163,7 @@
     },
     "RSA": {
       "name": "South Africa",
-      "elo": 1592
+      "elo": 1593
     },
     "NZL": {
       "name": "New Zealand",
