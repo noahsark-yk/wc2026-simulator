@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T04:49:01.796Z",
+  "fetchedAt": "2026-12-10T16:17:57.525Z",
   "source": "eloratings.net",
   "matched": 48,
   "total": 48,
@@ -143,7 +143,7 @@
     },
     "PAN": {
       "name": "Panama",
-      "elo": 1661
+      "elo": 1649
     },
     "CZE": {
       "name": "Czechia",
