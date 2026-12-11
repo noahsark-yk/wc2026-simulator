@@ -5,7 +5,7 @@
     {
       "c": "MEX",
       "opta": 77.2,
-      "elo": 1841,
+      "elo": 1842,
       "g": "A",
       "f": "mx",
       "atk": {
@@ -705,12 +705,12 @@
     {
       "c": "NOR",
       "opta": 77.6,
-      "elo": 1935,
+      "elo": 1934,
       "g": "I",
       "f": "no",
       "atk": {
         "s": 1.53,
-        "w": 2.74
+        "w": 2.73
       },
       "def": {
         "s": 1.8,
@@ -809,7 +809,7 @@
       "g": "K",
       "f": "pt",
       "atk": {
-        "s": 1.46,
+        "s": 1.45,
         "w": 2.56
       },
       "def": {
@@ -845,7 +845,7 @@
     {
       "c": "UZB",
       "opta": 70.4,
-      "elo": 1645,
+      "elo": 1646,
       "g": "K",
       "f": "uz",
       "atk": {
@@ -964,7 +964,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-11T06:59:06.765Z",
+    "generatedAt": "2026-12-11T17:39:32.969Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",

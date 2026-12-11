@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T06:52:37.655Z",
+  "fetchedAt": "2026-12-11T17:33:11.080Z",
   "source": "eloratings.net",
   "matched": 48,
   "total": 48,
@@ -51,7 +51,7 @@
     },
     "NOR": {
       "name": "Norway",
-      "elo": 1935
+      "elo": 1934
     },
     "MAR": {
       "name": "Morocco",
@@ -79,7 +79,7 @@
     },
     "MEX": {
       "name": "Mexico",
-      "elo": 1841
+      "elo": 1842
     },
     "AUT": {
       "name": "Austria",
@@ -151,7 +151,7 @@
     },
     "UZB": {
       "name": "Uzbekistan",
-      "elo": 1645
+      "elo": 1646
     },
     "JOR": {
       "name": "Jordan",
