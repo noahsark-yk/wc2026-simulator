@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T17:33:11.080Z",
+  "fetchedAt": "2026-12-12T06:51:08.099Z",
   "source": "eloratings.net",
   "matched": 48,
   "total": 48,
@@ -91,7 +91,7 @@
     },
     "USA": {
       "name": "United States",
-      "elo": 1810
+      "elo": 1811
     },
     "SWE": {
       "name": "Sweden",
@@ -99,7 +99,7 @@
     },
     "AUS": {
       "name": "Australia",
-      "elo": 1772
+      "elo": 1773
     },
     "CAN": {
       "name": "Canada",
@@ -151,7 +151,7 @@
     },
     "UZB": {
       "name": "Uzbekistan",
-      "elo": 1646
+      "elo": 1645
     },
     "JOR": {
       "name": "Jordan",

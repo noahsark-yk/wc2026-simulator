@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "source": "Auto-generated from eloratings.net",
   "teams": [
     {
@@ -193,7 +193,7 @@
         "w": 2.25
       },
       "def": {
-        "s": 1.37,
+        "s": 1.38,
         "w": 0.41
       },
       "fifaR": 5,
@@ -245,7 +245,7 @@
     {
       "c": "USA",
       "opta": 73.1,
-      "elo": 1810,
+      "elo": 1811,
       "g": "D",
       "f": "us",
       "atk": {
@@ -279,13 +279,13 @@
       "fifaR": 31,
       "fifaP": 1559.89,
       "adjA": 0.81,
-      "adjD": 0.84,
+      "adjD": 0.85,
       "wpe": 1.05
     },
     {
       "c": "AUS",
       "opta": 75.6,
-      "elo": 1772,
+      "elo": 1773,
       "g": "D",
       "f": "au",
       "atk": {
@@ -845,7 +845,7 @@
     {
       "c": "UZB",
       "opta": 70.4,
-      "elo": 1646,
+      "elo": 1645,
       "g": "K",
       "f": "uz",
       "atk": {
@@ -889,7 +889,7 @@
       "g": "L",
       "f": "gb-eng",
       "atk": {
-        "s": 2.08,
+        "s": 2.07,
         "w": 2.23
       },
       "def": {
@@ -964,11 +964,11 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-11T17:39:32.969Z",
+    "generatedAt": "2026-12-12T06:58:14.088Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",
-    "fifaLastUpdated": "2026-12-11",
+    "fifaLastUpdated": "2026-12-12",
     "fifaTeamCount": 48,
     "methodology": {
       "primaryPeriodStart": "2022-01-01",
