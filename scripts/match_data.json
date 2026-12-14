@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T15:32:38.972Z",
+  "fetchedAt": "2026-12-14T04:49:58.951Z",
   "source": "eloratings.net",
   "completedSoFar": 48,
   "totalCountries": 48,
@@ -14890,6 +14890,14 @@
       "code": "USA",
       "ok": true,
       "matches": [
+        {
+          "date": "2026-12-13",
+          "isHome": true,
+          "opponentName": "Jamaica",
+          "ourScore": 4,
+          "oppScore": 0,
+          "tournament": "Friendly"
+        },
         {
           "date": "2026-11-17",
           "isHome": true,

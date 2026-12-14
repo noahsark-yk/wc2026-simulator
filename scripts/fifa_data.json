@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "source": "inside.fifa.com (live)",
   "sourceScheduleId": "FRS_Male_Football_20261118",
   "sourceConfirmedDate": null,
@@ -57,13 +57,13 @@
       "rank": 13,
       "points": 1723.64
     },
-    "CRO": {
-      "rank": 15,
-      "points": 1714.22
-    },
     "USA": {
+      "rank": 15,
+      "points": 1714.63
+    },
+    "CRO": {
       "rank": 16,
-      "points": 1713.56
+      "points": 1714.22
     },
     "JPN": {
       "rank": 17,

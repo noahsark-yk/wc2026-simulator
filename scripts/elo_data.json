@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T15:26:10.770Z",
+  "fetchedAt": "2026-12-14T04:43:42.744Z",
   "source": "eloratings.net",
   "matched": 48,
   "total": 48,
@@ -85,13 +85,13 @@
       "name": "Austria",
       "elo": 1838
     },
+    "USA": {
+      "name": "United States",
+      "elo": 1816
+    },
     "SEN": {
       "name": "Senegal",
       "elo": 1812
-    },
-    "USA": {
-      "name": "United States",
-      "elo": 1811
     },
     "SWE": {
       "name": "Sweden",

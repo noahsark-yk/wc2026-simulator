@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "source": "Auto-generated from eloratings.net",
   "teams": [
     {
@@ -110,7 +110,7 @@
       "f": "ba",
       "atk": {
         "s": 0.89,
-        "w": 1.72
+        "w": 1.73
       },
       "def": {
         "s": 2.22,
@@ -245,21 +245,21 @@
     {
       "c": "USA",
       "opta": 73.1,
-      "elo": 1811,
+      "elo": 1816,
       "g": "D",
       "f": "us",
       "atk": {
         "s": 1.53,
-        "w": 2.29
+        "w": 2.35
       },
       "def": {
         "s": 1.78,
-        "w": 0.84
+        "w": 0.81
       },
-      "fifaR": 16,
-      "fifaP": 1713.56,
-      "adjA": 1.3,
-      "adjD": 1,
+      "fifaR": 15,
+      "fifaP": 1714.63,
+      "adjA": 1.32,
+      "adjD": 0.98,
       "wpe": 1.1
     },
     {
@@ -630,7 +630,7 @@
       "f": "uy",
       "atk": {
         "s": 1.02,
-        "w": 2.2
+        "w": 2.21
       },
       "def": {
         "s": 1.43,
@@ -680,7 +680,7 @@
       "fifaP": 1655.34,
       "adjA": 1.12,
       "adjD": 0.79,
-      "wpe": 1.08
+      "wpe": 1.07
     },
     {
       "c": "IRQ",
@@ -760,7 +760,7 @@
       "fifaP": 1557.94,
       "adjA": 1,
       "adjD": 1.12,
-      "wpe": 1.04
+      "wpe": 1.03
     },
     {
       "c": "AUT",
@@ -878,7 +878,7 @@
       },
       "fifaR": 10,
       "fifaP": 1735.9,
-      "adjA": 1.08,
+      "adjA": 1.07,
       "adjD": 0.66,
       "wpe": 1.2
     },
@@ -916,7 +916,7 @@
         "s": 2.18,
         "w": 0.75
       },
-      "fifaR": 15,
+      "fifaR": 16,
       "fifaP": 1714.22,
       "adjA": 1.01,
       "adjD": 1.07,
@@ -964,11 +964,11 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-13T15:32:50.977Z",
+    "generatedAt": "2026-12-14T04:50:04.524Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",
-    "fifaLastUpdated": "2026-12-13",
+    "fifaLastUpdated": "2026-12-14",
     "fifaTeamCount": 48,
     "methodology": {
       "primaryPeriodStart": "2022-01-01",
@@ -980,7 +980,7 @@
       "shrinkK": 5,
       "globalMeans": {
         "atkS": 1.133,
-        "atkW": 2.042,
+        "atkW": 2.044,
         "defS": 1.749,
         "defW": 0.776
       }
