@@ -149,7 +149,7 @@
       "g": "B",
       "f": "ch",
       "atk": {
-        "s": 1.29,
+        "s": 1.28,
         "w": 2.18
       },
       "def": {
@@ -333,7 +333,7 @@
         "w": 2.41
       },
       "def": {
-        "s": 1.53,
+        "s": 1.54,
         "w": 0.68
       },
       "fifaR": 11,
@@ -964,7 +964,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-20T07:38:21.934Z",
+    "generatedAt": "2026-12-20T18:10:53.133Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",
