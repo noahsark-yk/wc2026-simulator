@@ -213,7 +213,7 @@
         "w": 2.12
       },
       "def": {
-        "s": 2.55,
+        "s": 2.54,
         "w": 1.03
       },
       "fifaR": 86,
@@ -793,7 +793,7 @@
         "w": 1.65
       },
       "def": {
-        "s": 2.5,
+        "s": 2.49,
         "w": 0.92
       },
       "fifaR": 72,
@@ -964,7 +964,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-21T08:26:49.082Z",
+    "generatedAt": "2026-12-21T22:00:23.200Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",
