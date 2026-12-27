@@ -245,7 +245,7 @@
     {
       "c": "USA",
       "opta": 73.1,
-      "elo": 1816,
+      "elo": 1815,
       "g": "D",
       "f": "us",
       "atk": {
@@ -685,7 +685,7 @@
     {
       "c": "IRQ",
       "opta": 63.2,
-      "elo": 1539,
+      "elo": 1538,
       "g": "I",
       "f": "iq",
       "atk": {
@@ -833,7 +833,7 @@
         "w": 1.53
       },
       "def": {
-        "s": 1.51,
+        "s": 1.52,
         "w": 0.65
       },
       "fifaR": 39,
@@ -938,7 +938,7 @@
       },
       "fifaR": 69,
       "fifaP": 1367.02,
-      "adjA": 0.64,
+      "adjA": 0.65,
       "adjD": 1.33,
       "wpe": 0.64
     },
@@ -964,7 +964,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-27T08:12:49.814Z",
+    "generatedAt": "2026-12-27T18:45:25.309Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",

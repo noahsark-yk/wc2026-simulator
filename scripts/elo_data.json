@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T08:06:16.448Z",
+  "fetchedAt": "2026-12-27T18:38:58.161Z",
   "source": "eloratings.net",
   "matched": 48,
   "total": 48,
@@ -87,7 +87,7 @@
     },
     "USA": {
       "name": "United States",
-      "elo": 1816
+      "elo": 1815
     },
     "SEN": {
       "name": "Senegal",
@@ -175,7 +175,7 @@
     },
     "IRQ": {
       "name": "Iraq",
-      "elo": 1539
+      "elo": 1538
     },
     "CPV": {
       "name": "Cape Verde",
