@@ -390,7 +390,7 @@
       "f": "ec",
       "atk": {
         "s": 0.77,
-        "w": 1.52
+        "w": 1.53
       },
       "def": {
         "s": 1.05,
@@ -549,7 +549,7 @@
       "g": "G",
       "f": "nz",
       "atk": {
-        "s": 0.89,
+        "s": 0.9,
         "w": 2.2
       },
       "def": {
@@ -964,7 +964,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-28T09:23:18.905Z",
+    "generatedAt": "2026-12-28T23:41:22.075Z",
     "eloSource": "eloratings.net",
     "matchSource": "eloratings.net",
     "fifaSource": "inside.fifa.com (live)",
