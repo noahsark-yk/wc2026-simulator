@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T09:01:14.950Z",
+  "fetchedAt": "2026-12-31T20:51:10.884Z",
   "source": "eloratings.net",
   "completedSoFar": 48,
   "totalCountries": 48,
@@ -7823,7 +7823,9 @@
           "tournament": "European League B"
         }
       ],
-      "sourceUrl": "https://www.eloratings.net/Czechia"
+      "sourceUrl": "https://www.eloratings.net/Czechia",
+      "staleFromPrior": true,
+      "freshFetchError": "navigation failed"
     },
     "NOR": {
       "code": "NOR",
